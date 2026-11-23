@@ -1,5 +1,14 @@
 # Progress
 
+## 2026-11-23: Document Harbor and BenchFlow integrations
+
+- Resolution: Added a README News entry describing the BenchFlow and Harbor
+  integrations, their supported commands, and links to the integration guides.
+- Validation: `uv run pytest -q tests/test_readme_examples.py
+  tests/test_benchflow.py tests/test_harbor_export.py tests/test_harbor_verify.py
+  tests/test_harbor_aggregate.py` passed with 69 tests.
+- Fix commit: `bd739ec`.
+
 ## 2026-10-30: Restricted Claude OS network isolation
 
 - Problem: restricted disabled built-in search/fetch but CLI model traffic and
