@@ -47,6 +47,17 @@
 
 Release notes: [0.3.0](docs/releases/0.3.0.md).
 
+## News
+
+- **November 2026** — ASI-Bench now integrates with [BenchFlow](docs/guide/benchflow.md)
+  and [Harbor](docs/guide/harbor.md). BenchFlow can schedule agent runs and score
+  materialized `seed31415` attempts with `asibench benchflow-score`. Harbor can
+  export task bundles, run agents, verify recovered artifacts, and aggregate
+  scores with `asibench harbor export`, `asibench harbor-verify`, and
+  `asibench harbor aggregate`. Both integrations reuse ASI-Bench's isolated
+  scoring and task-runtime preparation, with evaluator failures reported
+  separately from valid submission scores.
+
 ## Paper
 
 **ASI-Bench: At the Dawn of Artificial Superintelligence**
